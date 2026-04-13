@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../GIT-Harianna"
+		},
+		{
+			"path": "../Git-Branch"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "harianna-ios"
+	}
+}
